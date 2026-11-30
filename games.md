@@ -1391,3 +1391,4 @@ or an irregular past tense.
 * 1987: `THANK=.Ha.. AHEAD=.HEA. CHEAP=.HEA. SHEAR=SHEA.` yields `SHEAF`
 * 1988: `PLANE=..... SHORT=..O.. MOODY=.OO.Y BOOZY=.OOZY` yields `WOOZY`
 * 1989: `SHRUG=..... CLASP=....p DOPEY=.opeY` *includes* `PEONY`
+* 1990: `CYBER=....r GRIFT=.r..t STRAW=.tR.w` yields `WORTH`

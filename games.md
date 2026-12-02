@@ -1393,3 +1393,4 @@ or an irregular past tense.
 * 1989: `SHRUG=..... CLASP=....p DOPEY=.opeY` *includes* `PEONY`
 * 1990: `CYBER=....r GRIFT=.r..t STRAW=.tR.w` yields `WORTH`
 * 1991: `DEIFY=.e... SHOVE=S...E SKATE=S.a.E SABLE=SA..E` yields `SAUCE`
+* 1992: `SCALP=..... MITER=....r ROUND=rO..d WORDY=.ORdY` yields `DORKY`

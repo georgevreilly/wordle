@@ -1395,3 +1395,4 @@ or an irregular past tense.
 * 1991: `DEIFY=.e... SHOVE=S...E SKATE=S.a.E SABLE=SA..E` yields `SAUCE`
 * 1992: `SCALP=..... MITER=....r ROUND=rO..d WORDY=.ORdY` yields `DORKY`
 * 1993: `STREW=..r.. ROUND=R...d` *includes* `RADAR`
+* 1994: `BRINK=..i.. PILOT=.I..T CIVET=.I..T MIGHT=.IGHT` *includes* `FIGHT`

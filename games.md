@@ -1396,3 +1396,4 @@ or an irregular past tense.
 * 1992: `SCALP=..... MITER=....r ROUND=rO..d WORDY=.ORdY` yields `DORKY`
 * 1993: `STREW=..r.. ROUND=R...d` *includes* `RADAR`
 * 1994: `BRINK=..i.. PILOT=.I..T CIVET=.I..T MIGHT=.IGHT` *includes* `FIGHT`
+* 1995: `AUGER=...er STINK=s.... HORSE=..rSe DRESS=.RESS` *includes* `CRESS`

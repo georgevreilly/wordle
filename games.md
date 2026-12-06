@@ -1397,3 +1397,4 @@ or an irregular past tense.
 * 1993: `STREW=..r.. ROUND=R...d` *includes* `RADAR`
 * 1994: `BRINK=..i.. PILOT=.I..T CIVET=.I..T MIGHT=.IGHT` *includes* `FIGHT`
 * 1995: `AUGER=...er STINK=s.... HORSE=..rSe DRESS=.RESS` *includes* `CRESS`
+* 1996: `GLYPH=.ly.. TRULY=.r.LY EARLY=.ArLY` yields `RALLY`

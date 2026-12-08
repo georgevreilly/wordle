@@ -1399,3 +1399,4 @@ or an irregular past tense.
 * 1995: `AUGER=...er STINK=s.... HORSE=..rSe DRESS=.RESS` *includes* `CRESS`
 * 1996: `GLYPH=.ly.. TRULY=.r.LY EARLY=.ArLY` yields `RALLY`
 * 1997: `PRONG=..O.. SHOVE=..O.E BLOKE=..O.E` *includes* `DIODE`
+* 1998: `BELCH=..... FRAUD=..... STONY=S.O.Y` yields `SMOKY`

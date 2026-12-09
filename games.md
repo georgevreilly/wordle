@@ -1400,3 +1400,4 @@ or an irregular past tense.
 * 1996: `GLYPH=.ly.. TRULY=.r.LY EARLY=.ArLY` yields `RALLY`
 * 1997: `PRONG=..O.. SHOVE=..O.E BLOKE=..O.E` *includes* `DIODE`
 * 1998: `BELCH=..... FRAUD=..... STONY=S.O.Y` yields `SMOKY`
+* 1999: `DURST=.U..T CUBIT=.U.iT GUILT=.UI.T QUINT=QUI.T` yields `QUIET`
